@@ -25,8 +25,10 @@ namespace EsercizioVerifica
 
         }
 
-        public void AddUser(User user)
+        public void AddUser(User user, string name , string key)
         {
+            user.Name = name;
+            user.Password = key;
             users.Add(user);
         }
 
